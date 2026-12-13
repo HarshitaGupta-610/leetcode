@@ -59,6 +59,7 @@ repo for leetcode question ' s solutions
 | [0238-product-of-array-except-self](https://github.com/HarshitaGupta-610/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/HarshitaGupta-610/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/HarshitaGupta-610/leetcode/tree/master/0268-missing-number) |
+| [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/HarshitaGupta-610/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/HarshitaGupta-610/leetcode/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0416-partition-equal-subset-sum](https://github.com/HarshitaGupta-610/leetcode/tree/master/0416-partition-equal-subset-sum) |
@@ -409,6 +410,7 @@ repo for leetcode question ' s solutions
 | [0198-house-robber](https://github.com/HarshitaGupta-610/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0213-house-robber-ii) |
 | [0279-perfect-squares](https://github.com/HarshitaGupta-610/leetcode/tree/master/0279-perfect-squares) |
+| [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/HarshitaGupta-610/leetcode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/HarshitaGupta-610/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/HarshitaGupta-610/leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -500,6 +502,7 @@ repo for leetcode question ' s solutions
 | [0226-invert-binary-tree](https://github.com/HarshitaGupta-610/leetcode/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/HarshitaGupta-610/leetcode/tree/master/0279-perfect-squares) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/HarshitaGupta-610/leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
 | [0365-water-and-jug-problem](https://github.com/HarshitaGupta-610/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0542-01-matrix](https://github.com/HarshitaGupta-610/leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/HarshitaGupta-610/leetcode/tree/master/0547-number-of-provinces) |
@@ -1136,4 +1139,12 @@ repo for leetcode question ' s solutions
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/HarshitaGupta-610/leetcode/tree/master/3934-smallest-unique-subarray) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
