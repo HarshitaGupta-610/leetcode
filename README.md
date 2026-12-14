@@ -885,6 +885,7 @@ repo for leetcode question ' s solutions
 | [0039-combination-sum](https://github.com/HarshitaGupta-610/leetcode/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/HarshitaGupta-610/leetcode/tree/master/0051-n-queens) |
+| [0052-n-queens-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/HarshitaGupta-610/leetcode/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/HarshitaGupta-610/leetcode/tree/master/0093-restore-ip-addresses) |
 | [0494-target-sum](https://github.com/HarshitaGupta-610/leetcode/tree/master/0494-target-sum) |
@@ -1153,4 +1154,8 @@ repo for leetcode question ' s solutions
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/HarshitaGupta-610/leetcode/tree/master/0322-coin-change) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
