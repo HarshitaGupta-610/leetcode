@@ -583,6 +583,7 @@ repo for leetcode question ' s solutions
 | [0553-optimal-division](https://github.com/HarshitaGupta-610/leetcode/tree/master/0553-optimal-division) |
 | [0628-maximum-product-of-three-numbers](https://github.com/HarshitaGupta-610/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [0728-self-dividing-numbers](https://github.com/HarshitaGupta-610/leetcode/tree/master/0728-self-dividing-numbers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/HarshitaGupta-610/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [0836-rectangle-overlap](https://github.com/HarshitaGupta-610/leetcode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/HarshitaGupta-610/leetcode/tree/master/0877-stone-game) |
