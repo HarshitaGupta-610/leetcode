@@ -1140,6 +1140,7 @@ repo for leetcode question ' s solutions
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/HarshitaGupta-610/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/HarshitaGupta-610/leetcode/tree/master/0229-majority-element-ii) |
 ## DP on Trees
 |  |
